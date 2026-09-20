@@ -1,0 +1,12 @@
+﻿namespace Bank.Core.Models;
+public class Manager
+{
+    public int Id { get; set; }
+    public string FullName { get; set; } = null!;
+    public string Email { get; set; } = null!;
+    public string PhoneNumber { get; set; } = null!;
+    public DateTime HireDate { get; set; }
+    public string BranchCode { get; set; } = string.Empty;
+    public Branch Branch { get; set; } = null!;
+
+}
