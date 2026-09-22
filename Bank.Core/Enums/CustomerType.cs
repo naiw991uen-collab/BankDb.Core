@@ -1,0 +1,6 @@
+﻿namespace Bank.Core.Enums;
+public enum CustomerType
+{
+    Individual = 1,
+    Business
+}
